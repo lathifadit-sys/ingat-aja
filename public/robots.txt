@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin
+Disallow: /klien
+Disallow: /profil
+Disallow: /notifikasi
+Disallow: /push
